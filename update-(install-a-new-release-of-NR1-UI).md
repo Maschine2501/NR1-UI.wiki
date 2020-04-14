@@ -9,7 +9,7 @@ sudo rm -r NR1-UI
 ### after the step above, follow [5th step](https://github.com/Maschine2501/NR1-UI/wiki/Installation-steps-(stable-release)) from "installation steps (stable release)"
 
 
-## nightly:
+# nightly:
 ---
 ### 1st uninstall:
 ```
