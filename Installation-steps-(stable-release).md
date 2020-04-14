@@ -69,7 +69,7 @@ sudo pip3 install pycurl
 ```
 
 ## 5th step:
-### install Volumio OledUI
+### install NR1-UI
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
  
