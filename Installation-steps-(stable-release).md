@@ -95,4 +95,7 @@ reboot
 sudo journalctl -fu nr1ui.service
 ```
 
+## update:
+Follow [this](https://github.com/Maschine2501/NR1-UI/wiki/update-(install-a-new-release-of-NR1-UI)) guide. 
+
 
