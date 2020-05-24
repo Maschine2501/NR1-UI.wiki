@@ -63,6 +63,8 @@ sudo pip3 install socketIO-client
 
 sudo pip3 install --upgrade luma.oled
 
+sudo pip3 install gpiozero
+
 sudo apt install libcurl4-openssl-dev libssl-dev
 
 sudo pip3 install pycurl
@@ -74,12 +76,18 @@ sudo pip3 install pycurl
 git clone https://github.com/Maschine2501/NR1-UI.git
  
 chmod +x ~/NR1-UI/nr1ui-nightly.py
+
+chmod +x ~/NR1-UI/Standby.py
  
 sudo cp ~/NR1-UI/nr1ui-nightly.service /lib/systemd/system/
+
+sudo cp ~/NR1-UI/Standby.service /lib/systemd/system/
  
 sudo systemctl daemon-reload
  
 sudo systemctl enable nr1ui-nightly.service
+
+sudo systemctl enable Standby.service
 
 reboot
 ```
