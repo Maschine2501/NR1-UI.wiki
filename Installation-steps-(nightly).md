@@ -67,7 +67,7 @@ sudo pip3 install gpiozero
 
 sudo pip3 install psutil
 
-sudo apt install libcurl4-openssl-dev libssl-dev
+sudo apt install -y libcurl4-openssl-dev libssl-dev
 
 sudo pip3 install pycurl
 ```
