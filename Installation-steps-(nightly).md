@@ -55,7 +55,7 @@ sudo pip3 install -U setuptools
 ## 4th step:
 ### install all dependencies
 ```
-sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio
+sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio libffi-dev libcurl4-openssl-dev libssl-dev
 
 sudo pip3 install --upgrade setuptools pip wheel
 
@@ -67,9 +67,9 @@ sudo pip3 install gpiozero
 
 sudo pip3 install psutil
 
-sudo apt install -y libcurl4-openssl-dev libssl-dev
-
 sudo pip3 install pycurl
+
+sudo pip install pcf8574
 ```
 
 ## 5th step:
