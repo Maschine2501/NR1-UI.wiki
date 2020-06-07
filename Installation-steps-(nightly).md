@@ -63,7 +63,7 @@ sudo pip3 install psutil
 
 sudo pip3 install pycurl
 
-sudo pip install pcf8574
+sudo pip3 install pcf8574
 ```
 
 ## 5th step:
