@@ -57,8 +57,6 @@ sudo pip3 install socketIO-client
 
 sudo pip3 install --upgrade luma.oled
 
-sudo pip3 install gpiozero
-
 sudo pip3 install psutil
 
 sudo pip3 install pycurl
