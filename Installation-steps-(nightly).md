@@ -8,13 +8,7 @@ sudo apt-get update
 ## 2nd step:
 ### install Python 3.5.2
 ```
-sudo apt-get install -y build-essential libc6-dev
-
-sudo apt-get install -y libncurses5-dev libncursesw5-dev libreadline6-dev
-
-sudo apt-get install -y libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev
-
-sudo apt-get install -y libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev
+sudo apt-get install -y build-essential libc6-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev
 
 wget https://www.python.org/ftp/python/3.5.2/Python-3.5.2.tgz
 
