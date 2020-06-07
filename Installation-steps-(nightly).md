@@ -62,6 +62,8 @@ sudo pip3 install psutil
 sudo pip3 install pycurl
 
 sudo pip3 install pcf8574
+
+sudo pip3 install readchar
 ```
 
 ## 5th step:
