@@ -174,15 +174,15 @@ reboot
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
  
-chmod +x ~/NR1-UI/nr1ui-nightly.py
+chmod +x ~/NR1-UI/test.py
 
-sudo cp ~/NR1-UI/nr1ui-nightly.service /lib/systemd/system/
+sudo cp ~/NR1-UI/test.service /lib/systemd/system/
 
 sudo systemctl daemon-reload
  
-sudo systemctl enable nr1ui-nightly.service
+sudo systemctl enable test.service
 
-sudo systemctl stop nr1ui-nightly.service
+sudo systemctl start test.service
 ```
 
 ## 9th step:
