@@ -61,7 +61,11 @@ sudo pip3 install --upgrade luma.oled
 
 sudo pip3 install psutil
 
+sudo pip3 install pcf8574
+
 sudo pip3 install pycurl
+
+sudo pip3 install gpiozero
 
 sudo pip3 install readchar
 
@@ -174,15 +178,15 @@ reboot
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
  
-chmod +x ~/NR1-UI/test.py
+chmod +x ~/NR1-UI/nr1ui-main.py
 
-sudo cp ~/NR1-UI/test.service /lib/systemd/system/
+sudo cp ~/NR1-UI/nr1ui-main.service /lib/systemd/system/
 
 sudo systemctl daemon-reload
  
-sudo systemctl enable test.service
+sudo systemctl enable nr1ui-main.service
 
-sudo systemctl start test.service
+sudo systemctl start nr1ui-main.service
 ```
 
 ## 9th step:
@@ -193,7 +197,7 @@ sudo systemctl start test.service
 ## If something is wrong:
 ### check the journal!
 ```
-sudo journalctl -fu nr1ui-nightly.service
+sudo journalctl -fu nr1ui-main.service
 ```
 
 
