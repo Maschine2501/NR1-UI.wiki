@@ -30,7 +30,6 @@ gpu_mem=32
 max_usb_current=1
 dtparam=audio=on
 audio_pwm_mode=2
-dtparam=i2c_arm=on
 disable_splash=1
 hdmi_force_hotplug=1
 hdmi_group=2
@@ -43,7 +42,14 @@ dtparam=i2c_arm=on
 
 include userconfig.txt
 ``` 
-
+* save the file (with same name and folder!)
+* In the SD-Card Folder "boot", create a new textfile without any letters in it.
+* rename the textfile to "ssh" ("newtextfile.txt -> rename -> ssh)
 
 ## 3rd step:
-### Update your default pip installation with:
+---
+### Boot the Raspberry Pi up and get PuTTy / KiTTy ready
+* put sd-card in the raspberry, (connet it to a network) and let it boot
+* download either PuTTy or KiTTy (ssh clients) 
+* research on how to connect to a Raspberry using ssh [search](https://www.google.com/search?client=firefox-b-d&q=raspberry+connect+by+ssh) 
+* log in to the Pi with ssh, standard user=volumio, standard pw=volumio
