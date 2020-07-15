@@ -180,7 +180,7 @@ git clone https://github.com/Maschine2501/NR1-UI.git
  
 chmod +x ~/NR1-UI/nr1ui-1322.py
 
-sudo cp ~/NR1-UI/nr1ui-1322.service /lib/systemd/system/
+sudo cp ~/NR1-UI/service-files/nr1ui-1322.service /lib/systemd/system/
 
 sudo systemctl daemon-reload
  
