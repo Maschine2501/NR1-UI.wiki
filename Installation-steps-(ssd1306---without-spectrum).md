@@ -71,15 +71,15 @@ sudo pip3 install readchar
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
  
-chmod +x ~/NR1-UI/nr1ui-nightly.py
+chmod +x ~/NR1-UI/nr1ui-1306-withoutspectrum.py
 
-sudo cp ~/NR1-UI/nr1ui-nightly.service /lib/systemd/system/
+sudo cp ~/NR1-UI/nr1ui-1306-withoutspectrum.service /lib/systemd/system/
 
 sudo systemctl daemon-reload
  
-sudo systemctl enable nr1ui-nightly.service
+sudo systemctl enable nr1ui-1306-withoutspectrum.py
 
-sudo systemctl stop nr1ui-nightly.service
+sudo systemctl start nr1ui-1306-withoutspectrum.py
 ```
 
 ## 6th step:
@@ -90,7 +90,7 @@ sudo systemctl stop nr1ui-nightly.service
 ## If something is wrong:
 ### check the journal!
 ```
-sudo journalctl -fu nr1ui-nightly.service
+sudo journalctl -fu nr1ui-1306-withoutspectrum.service 
 ```
 
 
