@@ -178,15 +178,15 @@ reboot
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
  
-chmod +x ~/NR1-UI/nr1ui-main.py
+chmod +x ~/NR1-UI/nr1ui.py
 
-sudo cp ~/NR1-UI/nr1ui-main.service /lib/systemd/system/
+sudo cp ~/NR1-UI/nr1ui.service /lib/systemd/system/
 
 sudo systemctl daemon-reload
  
-sudo systemctl enable nr1ui-main.service
+sudo systemctl enable nr1ui.service
 
-sudo systemctl start nr1ui-main.service
+sudo systemctl start nr1ui.service
 ```
 
 ## 9th step:
@@ -197,7 +197,7 @@ sudo systemctl start nr1ui-main.service
 ## If something is wrong:
 ### check the journal!
 ```
-sudo journalctl -fu nr1ui-main.service
+sudo journalctl -fu nr1ui.service
 ```
 
 
