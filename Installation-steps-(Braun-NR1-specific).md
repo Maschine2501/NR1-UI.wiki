@@ -1,12 +1,12 @@
-## 1st step:
-### configure time(-zone) and update the package list
+# 1st step:
+## configure time(-zone) and update the package list
 ```
 sudo dpkg-reconfigure tzdata
 
 sudo apt-get update
 ```
-## 2nd step:
-### install Python 3.5.2
+# 2nd step:
+## install Python 3.5.2
 ```
 sudo apt-get install -y build-essential libc6-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev
 
@@ -27,27 +27,27 @@ cd
 sudo rm -fr ./Python-3.5.2*
 ```
 
-#### Check Python Version:
+### Check Python Version:
 ```
 python3 --version
 
 pip3 -v
 ```
-#### If python3 != 3.5.2, set symlink:
+### If python3 != 3.5.2, set symlink:
 ```
 alias python3=python3.5
 ```
 
-## 3rd step:
-### Update your default pip installation with:
+# 3rd step:
+## Update your default pip installation with:
 ```
 sudo pip3 install -U pip
 
 sudo pip3 install -U setuptools
 ```
 
-## 4th step:
-### install all dependencies
+# 4th step:
+## install all dependencies
 ```
 sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio libffi-dev libcurl4-openssl-dev libssl-dev
 
@@ -71,9 +71,8 @@ sudo pip3 install readchar
 
 ```
 
-## 5th step:
-### install Cava
-
+# 5th step:
+## install Cava
 ```
 git clone https://github.com/karlstav/cava.git
 
@@ -88,8 +87,8 @@ make
 sudo make install
 ```
 
-## 6th step:
-### MPD configuration:
+# 6th step:
+## MPD configuration:
 
 ```
 sudo nano /etc/mpd.conf 
@@ -117,7 +116,7 @@ audio_output {
 sudo service mpd restart
 ```
 
-## 7th step:
+# 7th step:
 ## Cava/Fifo Configuration:
 
 ```
@@ -140,7 +139,7 @@ sample_bits = 16
 ```
 [general]
 
-bars = 16
+bars = 128
 
 [output]
 
@@ -150,10 +149,122 @@ raw_target = /tmp/cava_fifo
 
 data_format = ascii
 
-ascii_max_range = 20
+ascii_max_range = 40
+
+```
+### save the file (Ctrl.+X, Y, Enter)
+
+
+# 8th step:
+## install Cava 2 (used for loudness-graph)
+
+```
+git clone https://github.com/karlstav/cava.git /home/volumio/CAVAinstall
+
+cd CAVAinstall
+
+sudo nano autogen.sh
+ ```
+### In this file, change every a occurrence of "cava" to "cava2"
+### the resulting content should look like this:
+```
+#!/bin/sh
+
+if [ -d .git ]; then
+  git describe --always --tags --dirty > version # get version from git
+else
+  echo 0.7.2 > version # hard coded versions
+fi
+
+libtoolize
+aclocal
+autoconf
+automake --add-missing
+
+CONFIGDIR=$XDG_CONFIG_HOME/cava2
+
+if [ -z "$XDG_CONFIG_HOME" ]; then CONFIGDIR=$HOME/.config/cava2; fi
+
+mkdir -p "$CONFIGDIR"
+[ -f "$CONFIGDIR"/config ] || cp example_files/config "$CONFIGDIR"/config
+```
+### save the file (Ctrl.+X, Y, Enter)
+### Now we move on with the installation of cava
+```
+./autogen.sh
+
+./configure --prefix=/home/volumio/CAVA2
+
+make
+
+sudo make install
+```
+
+# 9th step:
+## MPD configuration:
+
+```
+sudo nano /etc/mpd.conf 
+```
+
+### add this lines at the end of the file:
+
+```
+audio_output {
+
+    type     "fifo"
+
+    name     "my_fifo2"
+
+    path     "/tmp/mpd2.fifo"
+
+    format   "44100:16:2"
+
+}
+```
+
+### save the file (Ctrl.+X, Y, Enter)
+
+```
+sudo service mpd restart
+```
+
+# 10th step:
+## Cava 2 / Fifo Configuration:
+
+```
+sudo nano ~/.config/cava2/config   
+```
+
+### somewhere by line 56-57
+### Uncomment the lines below (remove the ";" followed "by space")
+
+```
+method = fifo
+source = /tmp/mpd2.fifo
+sample_rate = 44100
+sample_bits = 16
 
 ```
 
+### then add the following:
+
+```
+[general]
+
+bars = 2
+
+[output]
+
+method = raw
+
+raw_target = /tmp/cava2_fifo
+
+data_format = ascii
+
+ascii_max_range = 64
+
+```
 ### save the file (Ctrl.+X, Y, Enter)
 
 ```
@@ -164,6 +275,8 @@ crontab -e
 
 ```
 @reboot /usr/local/bin/cava
+
+@reboot /home/volumio/CAVA2/bin/cava -p ~/.config/cava2/config
 ```
 
 ### save the file (Ctrl.+X, Y, Enter)
@@ -172,8 +285,8 @@ crontab -e
 reboot
 ```
 
-## 8th step:
-### install NR1-UI
+# 11th step:
+## install NR1-UI
 
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
@@ -189,15 +302,14 @@ sudo systemctl enable nr1ui.service
 sudo systemctl start nr1ui.service
 ```
 
-## 9th step:
-### profit!
+# 12th step:
+## profit!
 -
 -
 -
-## If something is wrong:
-### check the journal!
+# If something is wrong:
+## check the journal!
 ```
 sudo journalctl -fu nr1ui.service
 ```
-
 
