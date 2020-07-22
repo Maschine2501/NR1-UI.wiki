@@ -53,20 +53,9 @@ sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-
 
 sudo pip3 install --upgrade setuptools pip wheel
 
-sudo pip3 install socketIO-client
-
 sudo pip3 install --upgrade luma.oled
 
-sudo pip3 install psutil
-
-sudo pip3 install pcf8574
-
-sudo pip3 install pycurl
-
-sudo pip3 install gpiozero
-
-sudo pip3 install readchar
-
+sudo pip3 install psutil socketIO-client pcf8574 pycurl gpiozero readchar
 ```
 
 # 5th step:
