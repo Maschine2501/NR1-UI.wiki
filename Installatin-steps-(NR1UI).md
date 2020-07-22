@@ -49,9 +49,7 @@ sudo pip3 install -U setuptools
 # 4th step:
 ## install all dependencies
 ```
-sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio libffi-dev libcurl4-openssl-dev libssl-dev
-
-sudo apt-get install -y git-core autoconf make libtool libfftw3-dev libasound2-dev cron libncursesw5-dev libpulse-dev libtool
+sudo apt-get install -y python3-dev python3-setuptools python3-pip libfreetype6-dev libjpeg-dev build-essential python-rpi.gpio libffi-dev libcurl4-openssl-dev libssl-dev git-core autoconf make libtool libfftw3-dev libasound2-dev cron libncursesw5-dev libpulse-dev libtool
 
 sudo pip3 install --upgrade setuptools pip wheel
 
