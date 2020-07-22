@@ -82,7 +82,7 @@ cd cava
 
 ./configure
 
-make
+make -j4
 
 sudo make install
 ```
