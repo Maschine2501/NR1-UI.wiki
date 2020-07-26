@@ -53,3 +53,7 @@ include userconfig.txt
 * download either PuTTy or KiTTy (ssh clients) 
 * research on how to connect to a Raspberry using ssh [search](https://www.google.com/search?client=firefox-b-d&q=raspberry+connect+by+ssh) 
 * log in to the Pi with ssh, standard user=volumio, standard pw=volumio
+
+## 4th step:
+---
+### log in to the Web-UI and finish the "first start setup"
