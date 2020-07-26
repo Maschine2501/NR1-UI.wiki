@@ -95,6 +95,17 @@ audio_output {
     format   "44100:16:2"
 
 }
+audio_output {
+
+    type     "fifo"
+
+    name     "my_fifo2"
+
+    path     "/tmp/mpd2.fifo"
+
+    format   "44100:16:2"
+
+}
 ```
 
 ### save the file (Ctrl.+X, Y, Enter)
@@ -126,17 +137,121 @@ source = /tmp/mpd.fifo
 ```
 [general]
 
+mode = normal
+
+framerate = 20
+
 bars = 64
+
+lower_cutoff_freq = 40
+higher_cutoff_freq = 20000
 
 [output]
 
 method = raw
 
+channels = stereo
+
 raw_target = /tmp/cava_fifo
 
 data_format = ascii
 
+ascii_max_range = 30
+
+gravity = 150
+
+```
+### save the file (Ctrl.+X, Y, Enter)
+
+# 8th step:
+## install Cava 2 (used for loudness-graph)
+
+```
+git clone https://github.com/karlstav/cava.git /home/volumio/CAVAinstall
+
+cd CAVAinstall
+
+sudo nano autogen.sh
+ ```
+### In this file, change every a occurrence of "cava" to "cava2"
+### the resulting content should look like this:
+```
+#!/bin/sh
+
+if [ -d .git ]; then
+  git describe --always --tags --dirty > version # get version from git
+else
+  echo 0.7.2 > version # hard coded versions
+fi
+
+libtoolize
+aclocal
+autoconf
+automake --add-missing
+
+CONFIGDIR=$XDG_CONFIG_HOME/cava2
+
+if [ -z "$XDG_CONFIG_HOME" ]; then CONFIGDIR=$HOME/.config/cava2; fi
+
+mkdir -p "$CONFIGDIR"
+[ -f "$CONFIGDIR"/config ] || cp example_files/config "$CONFIGDIR"/config
+```
+### save the file (Ctrl.+X, Y, Enter)
+### Now we move on with the installation of cava
+```
+./autogen.sh
+
+./configure --prefix=/home/volumio/CAVA2
+
+make -j4
+
+sudo make install
+```
+# 9th step:
+## Cava 2 / Fifo Configuration:
+
+```
+sudo nano ~/.config/cava2/config   
+```
+
+### somewhere by line 56-57
+### Uncomment the lines below (remove the ";" followed "by space")
+
+```
+method = fifo
+source = /tmp/mpd2.fifo
+; sample_rate = 44100
+; sample_bits = 16
+
+```
+
+### then add the following:
+
+```
+[general]
+
+mode = normal
+
+framerate = 20
+
+bars = 2
+
+lower_cutoff_freq = 40
+higher_cutoff_freq = 20000
+
+[output]
+
+method = raw
+
+channels = stereo
+
+raw_target = /tmp/cava2_fifo
+
+data_format = ascii
+
 ascii_max_range = 32
+
+gravity = 150
 
 ```
 ### save the file (Ctrl.+X, Y, Enter)
@@ -152,14 +267,14 @@ crontab -e
 
 @reboot /home/volumio/CAVA2/bin/cava -p ~/.config/cava2/config
 ```
-
 ### save the file (Ctrl.+X, Y, Enter)
 
+### now make a reboot:
 ```
 reboot
 ```
 
-# 8th step:
+# 10th step:
 ## install NR1-UI
 
 ```
@@ -176,7 +291,7 @@ sudo systemctl enable nr1ui.service
 sudo systemctl start nr1ui.service
 ```
 
-# 9th step:
+# 11th step:
 ## profit!
 -
 -
@@ -185,4 +300,13 @@ sudo systemctl start nr1ui.service
 ## check the journal!
 ```
 sudo journalctl -fu nr1ui.service
+```
+
+## Start the service (the program):
+```
+sudo systemctl start nr1ui.service
+```
+## Stop the service (the program):
+```
+sudo systemctl stop nr1ui.service
 ```
