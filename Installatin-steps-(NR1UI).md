@@ -55,7 +55,7 @@ sudo pip3 install --upgrade setuptools pip wheel
 
 sudo pip3 install --upgrade luma.oled
 
-sudo pip3 install psutil socketIO-client pcf8574 pycurl gpiozero readchar
+sudo pip3 install psutil socketIO-client pcf8574 pycurl gpiozero readchar numpy
 ```
 
 # 5th step:
