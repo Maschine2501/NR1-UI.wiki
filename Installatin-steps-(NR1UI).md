@@ -64,7 +64,19 @@ sudo pip3 install psutil socketIO-client pcf8574 pycurl gpiozero readchar numpy
 git clone https://github.com/karlstav/cava.git
 
 cd cava
+```
+### now we need to change the "sleep" value from 5 to 90 seconds.
+### this prevents the Screen to freeze if there's no sound during playback (silent-parts in a song)
+```
+sudo nano cava.c
+```
+### now look in line 855 for this:   if (sleep < p.framerate * 5) {
 
+### and change the line to this:     if (sleep < p.framerate * 90) {
+
+### save the file (Ctrl.+X, Y, Enter)
+
+```
 ./autogen.sh
 
 ./configure
@@ -197,7 +209,19 @@ mkdir -p "$CONFIGDIR"
 [ -f "$CONFIGDIR"/config ] || cp example_files/config "$CONFIGDIR"/config
 ```
 ### save the file (Ctrl.+X, Y, Enter)
-### Now we move on with the installation of cava
+
+
+### now we need to change the "sleep" value from 5 to 90 seconds.
+### this prevents the Screen to freeze if there's no sound during playback (silent-parts in a song)
+```
+sudo nano cava.c
+```
+### now look in line 855 for this:   if (sleep < p.framerate * 5) {
+
+### and change the line to this:     if (sleep < p.framerate * 90) {
+
+### save the file (Ctrl.+X, Y, Enter)
+
 ```
 ./autogen.sh
 
