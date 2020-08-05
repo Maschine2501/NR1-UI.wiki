@@ -93,6 +93,27 @@ sudo make install
 sudo nano /etc/mpd.conf 
 ```
 
+### Add / replace the following lines under audio-output.
+### The value buffer_time is new and fixes the latency issue of the spectrum.
+### Maybe you need to fine tune here later.
+
+### 1200000 = 1200000 Microseconds = 1.2 seconds
+
+```
+audio_output {
+                type            "alsa"
+                name            "alsa"
+                device          "hw:1,0"
+                buffer_time     "1200000"
+                dop                     "no"
+
+
+
+
+}
+
+```
+
 ### add this lines at the end of the file:
 
 ```
