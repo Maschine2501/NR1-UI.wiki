@@ -133,18 +133,7 @@ sudo service mpd restart
 sudo nano ~/.config/cava/config   
 ```
 
-### somewhere by line 56-57
-### Uncomment the lines below (remove the ";" followed "by space")
-
-```
-method = fifo
-source = /tmp/mpd.fifo
-; sample_rate = 44100
-; sample_bits = 16
-
-```
-
-### then add the following:
+### then add/change the following:
 
 ```
 [general]
@@ -158,6 +147,13 @@ bars = 64
 lower_cutoff_freq = 40
 higher_cutoff_freq = 20000
 
+[input]
+
+method = fifo
+source = /tmp/mpd.fifo
+; sample_rate = 44100
+; sample_bits = 16
+
 [output]
 
 method = raw
@@ -170,6 +166,8 @@ data_format = ascii
 
 ascii_max_range = 30
 
+[smoothing]
+
 gravity = 150
 
 ```
@@ -179,6 +177,8 @@ gravity = 150
 ## install Cava 2 (used for loudness-graph)
 
 ```
+cd
+
 git clone https://github.com/karlstav/cava.git /home/volumio/CAVAinstall
 
 cd CAVAinstall
@@ -238,18 +238,7 @@ sudo make install
 sudo nano ~/.config/cava2/config   
 ```
 
-### somewhere by line 56-57
-### Uncomment the lines below (remove the ";" followed "by space")
-
-```
-method = fifo
-source = /tmp/mpd2.fifo
-; sample_rate = 44100
-; sample_bits = 16
-
-```
-
-### then add the following:
+### then add / change the following:
 
 ```
 [general]
@@ -263,6 +252,13 @@ bars = 2
 lower_cutoff_freq = 40
 higher_cutoff_freq = 20000
 
+[input]
+
+method = fifo
+source = /tmp/mpd.fifo
+; sample_rate = 44100
+; sample_bits = 16
+
 [output]
 
 method = raw
@@ -275,12 +271,16 @@ data_format = ascii
 
 ascii_max_range = 32
 
+[smoothing]
+
 gravity = 150
 
 ```
 ### save the file (Ctrl.+X, Y, Enter)
 
 ```
+cd
+
 crontab -e
 ```
  
