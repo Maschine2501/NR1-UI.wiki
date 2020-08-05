@@ -255,7 +255,7 @@ higher_cutoff_freq = 20000
 [input]
 
 method = fifo
-source = /tmp/mpd.fifo
+source = /tmp/mpd2.fifo
 ; sample_rate = 44100
 ; sample_bits = 16
 
