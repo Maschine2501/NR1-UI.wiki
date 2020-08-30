@@ -4,7 +4,7 @@ How the Code generates and displays the UI:
 ---
 #### The Code uses [PIL (Pillow)](https://pillow.readthedocs.io/en/stable/reference/ImageDraw.html) to generate the displayed Picture.
 #### The generated Picture is displayed on the Oled with the [LUMA Module](https://luma-core.readthedocs.io/en/latest/intro.html).
-#### Please refer tto the links above, if you want to dive deeper into the syntax of PIL and LUMA.
+#### Please refer to the links above, if you want to dive deeper into the syntax of PIL and LUMA.
 
 Display Basic:
 ---
