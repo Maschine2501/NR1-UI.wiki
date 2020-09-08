@@ -12,3 +12,36 @@ sudo bash install.sh
 
 reboot
 ```
+## If something is wrong:
+### check the journal!
+
+#### For NR1UI:
+```
+sudo journalctl -fu nr1ui.service
+```
+#### For Cava1:
+```
+sudo journalctl -fu cava1.service
+```
+#### For Cava2:
+```
+sudo journalctl -fu cava2.service
+```
+
+### Stop the service (the program):
+```
+sudo systemctl stop nr1ui.service
+-or-
+sudo systemctl stop cava1.service
+-or-
+sudo systemctl stop cava2.service
+```
+
+Start the service (the program):
+```
+sudo systemctl start nr1ui.service
+-or-
+sudo systemctl start cava1.service
+-or-
+sudo systemctl start cava2.service
+```
