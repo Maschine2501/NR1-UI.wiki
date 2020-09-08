@@ -37,7 +37,7 @@ sudo systemctl stop cava1.service
 sudo systemctl stop cava2.service
 ```
 
-Start the service (the program):
+### Start the service (the program):
 ```
 sudo systemctl start nr1ui.service
 -or-
