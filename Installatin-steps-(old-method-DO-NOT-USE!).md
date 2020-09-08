@@ -1,3 +1,5 @@
+# OLD METHOD DO NOT USE!
+
 # 1st step:
 ## configure time(-zone) and update the package list
 ```
