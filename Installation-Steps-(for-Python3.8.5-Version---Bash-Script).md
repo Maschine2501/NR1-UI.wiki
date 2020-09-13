@@ -7,7 +7,8 @@ sudo chmod +x NR1-UI/install38.sh
 sudo bash NR1-UI/install38.sh
 ```
 ## Please be patient! The installation takes some time!
-### (on a raspberry pi 4 4GB around 20 minutes)
+### (on a raspberry pi 4 4GB around 30 minutes)
+
 ```
 sudo nano /etc/mpd.conf
 ```
