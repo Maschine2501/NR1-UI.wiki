@@ -4,7 +4,7 @@ git clone https://github.com/Maschine2501/NR1-UI.git
 
 sudo chmod +x NR1-UI/install38.sh
 
-sudo bash NR1-UI/install38.sh
+bash NR1-UI/install38.sh
 ```
 ## Please be patient! The installation takes some time!
 ### (on a raspberry pi 4 4GB around 30 minutes)
