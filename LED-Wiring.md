@@ -4,6 +4,17 @@
 * 2nd: LED directly connected to GPIO's of the Raspberry
 * 3rd: LED directly connected to a PCF8574
 
+## The functions of the LED's:
+ Usage of The LEDs:
+* led7 = more than 02% CPU load
+* led6 = more than 10% CPU load 
+* led5 = more than 25% CPU load
+* led4 = more than 50% CPU load
+* led3 = more than 75% CPU load
+* led2 = Power LED
+* led1 = Play LED
+* led0 = Stereo LED
+
 ### 1st: No LED
 Nothing to explain, I guess?
 You don't want any LED's at all...
