@@ -17,6 +17,8 @@ bash NR1-UI/install38.sh
 ```
 reboot
 ```
+# Here you are, all installed ;)
+---
 
 # If your have a noticed that Spectrum and Audio are not synchron:
 ## You need to adjust the Buffer_Time of MPD.
