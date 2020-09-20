@@ -42,7 +42,10 @@ sudo bash NR1-UI/mpd-buffertime.sh
 reboot
 ```
 
-
+# You can re-do the configuration Process:
+```
+sudo bash NR1-UI/PreConfiguration.sh
+```
 
 
 
