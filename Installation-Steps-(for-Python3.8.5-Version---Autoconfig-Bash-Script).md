@@ -2,9 +2,9 @@
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
 
-sudo chmod +x NR1-UI/install38conf.sh
+sudo chmod +x NR1-UI/install.sh
 
-bash NR1-UI/install38conf.sh
+bash NR1-UI/install.sh
 ```
 ## Please be patient! The installation takes some time!
 ### (on a raspberry pi 4 4GB around 30 minutes)
@@ -60,7 +60,7 @@ sudo bash NR1-UI/PreConfiguration.sh
 
 #### For NR1UI:
 ```
-sudo journalctl -fu nr1ui38-conf.service
+sudo journalctl -fu nr1ui.service
 ```
 #### For Cava1:
 ```
@@ -73,7 +73,7 @@ sudo journalctl -fu cava2.service
 
 ### Stop the service (the program):
 ```
-sudo systemctl stop nr1ui38-conf.service
+sudo systemctl stop nr1ui.service
 -or-
 sudo systemctl stop cava1.service
 -or-
@@ -82,7 +82,7 @@ sudo systemctl stop cava2.service
 
 ### Start the service (the program):
 ```
-sudo systemctl start nr1ui38-conf.service
+sudo systemctl start nr1ui.service
 -or-
 sudo systemctl start cava1.service
 -or-
