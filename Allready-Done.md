@@ -1,0 +1,35 @@
+## Allready Done:
+---
+- [x] Standby-Screen (when Playback is stoped, Time, Date and IP is Displayed)
+- [x] Automatic stop when playback is paused (value could be defined / declared)
+- [x] display Fileformat/Samplerate/Bitdepth in the NowPlayingScreen
+- [x] Scroll Text stops before shown completly -> text was defined as scrollText, which makes "black"-boxes arround the text
+- [x] one rotary removed
+- [x] 4 more Buttons via GPIO (needs some fine tuning)
+- [x] MediaInformationScreen (volumio.local/api/v1/collectionstats)
+- [x] Icons for the function of each button, depending on "state"
+- [x] migration to Python 3.5.2
+- [x] implemented an SIGTERM handler
+- [x] implemented a new StandbyLED module
+- [x] implemented a logic to select the active network card and display it`s IP
+- [x] removed Volume Screen and Volume interactions completely
+- [x] Add a "progress bar" for Playback
+- [x] integrated "CAVA" to display a bargraph spectrum
+- [x] added a "config"-part at the beginning of the code, to configure the whole display for your needs
+- [x] added a ssd1306 Version
+- [x] addes versions without spectrum for ssd1322 and ssd1306 displays
+- [x] Combine all Versions to one Code (with configuration at the begining)
+- [x] Make More Screen-Layouts -> selectable by config
+- [x] Add an "Playback-Indicator-Icon" to the NowPlayingScreen
+- [x] A VU-Meter Screen
+- [x] Screen selection Menu (Aviable in Stand-ByScreen (clock) by pressing button-C)
+- [x] VU-Meter-Bar-Layout -> Thanks Mihai for the Background Image! <3
+- [x] Peak-Hold enabled in VU-Meter-Bar-Layout -> Thanks [almajiro](https://github.com/almajiro) for providing a sample! <3
+- [x] Scrolling-Text is back!
+- [x] Tidal Playback is functional now
+- [x] Simplyfied installation routine by using a bassh-script
+- [x] Upgrade to latest Python (3.8.5) -> Alternative installation!
+- [x] added a configuration script to [installer](https://github.com/Maschine2501/NR1-UI/wiki/Installation-Steps-(for-Python3.8.5-Version---Autoconfig-Bash-Script))
+- [x] Python 3.5 (Support ends 13. september 2020) -> Upgrade to latest posssible version 
+- [x] PIP 21.0 (Support ends January 2021) -> Upgrade to latest posssible version
+- [x] Splitted Versions into unique Repositorys. Python 3.5.2 Version [here](https://github.com/Maschine2501/NR1-UI-352)
