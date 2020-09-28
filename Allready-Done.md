@@ -33,3 +33,5 @@
 - [x] Python 3.5 (Support ends 13. september 2020) -> Upgrade to latest posssible version 
 - [x] PIP 21.0 (Support ends January 2021) -> Upgrade to latest posssible version
 - [x] Splitted Versions into unique Repositorys. Python 3.5.2 Version [here](https://github.com/Maschine2501/NR1-UI-352)
+- [x] Added "Buffertime"-dialogue to main installation script
+- [x] Added "I2C-Adress"-Dialogue to main installation script
