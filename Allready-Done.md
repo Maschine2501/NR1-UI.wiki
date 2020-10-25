@@ -35,3 +35,4 @@
 - [x] Splitted Versions into unique Repositorys. Python 3.5.2 Version [here](https://github.com/Maschine2501/NR1-UI-352)
 - [x] Added "Buffertime"-dialogue to main installation script
 - [x] Added "I2C-Adress"-Dialogue to main installation script
+- [x] Added "Album-Art-Tool" in Setup (used for [NR1-UI-Remote](https://github.com/Maschine2501/NR1-UI-Remote))
