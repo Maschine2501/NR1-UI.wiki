@@ -8,7 +8,7 @@
 
 ## The GPIO connections
 
-![Wiring](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/Wiring.jpg)
+![Wiring](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/Wiring.jpg)
 
 ## Shematic for Buttons (pull-up):
 
