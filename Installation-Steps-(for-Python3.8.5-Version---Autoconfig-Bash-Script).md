@@ -2,12 +2,14 @@
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
 
-sudo chmod +x NR1-UI/install.sh
-
 bash NR1-UI/install.sh
 ```
 ## Please be patient! The installation takes some time!
 ### (on a raspberry pi 4 4GB around 30 minutes)
+
+# Important! 
+## If you have activated CAVA/Spectrum during Setup, 
+## go to WebUI (volumio.local) -> settings -> playback -> change to another device, save and switch back to your desired playback device and save aggain.
 
 ## Now just do a reboot:
 ```
@@ -19,41 +21,17 @@ reboot
 # If your have a noticed that Spectrum and Audio are not synchron:
 ## You need to adjust the Buffer_Time of MPD.
 ### The Way for Audiostream is faster than the way to the screen, therfore you may need to buffer it.
-### Just do:
+### Just edit the mpd.conf (restart afterwards...):
 ```
-sudo bash NR1-UI/mpd-buffertime.sh
+sudo nano /etc/mpd.conf
 ```
 ### After that, make a reboot
 
-### Sometimes it comes to a Failure Notification:
-```
-Job for mpd.service failed. See 'systemctl status mpd.service' and 'journalctl -xn' for details.
-```
-### ... Nothing to worry about, just do a reboot.
-
-
-# If you changed the Audio-Output in Volumio after the Installation of NR1-UI, the whole mpd.conf is overwritten.
-## -> In this case you have to do this:
-```
-sudo bash NR1-UI/mpd.sh
-
-sudo bash NR1-UI/mpd-buffertime.sh
-
-reboot
-```
 
 # You can re-do the configuration Process:
 ```
 sudo bash NR1-UI/PreConfiguration.sh
 ```
-
-
-
-
-
-
-
-
 
 ## If something is wrong:
 ### check the journal!
