@@ -8,8 +8,8 @@ bash NR1-UI/install.sh
 ### (on a raspberry pi 4 4GB around 30 minutes)
 
 # Important! 
-## If you have activated CAVA/Spectrum during Setup, 
-## go to WebUI (volumio.local) -> settings -> playback -> change to another device, save and switch back to your desired playback device and save aggain.
+### If you have activated CAVA/Spectrum during Setup: 
+### go to WebUI (volumio.local) -> settings -> playback -> change to another device, save and switch back to your desired playback device and save aggain.
 
 ## Now just do a reboot:
 ```
@@ -18,10 +18,10 @@ reboot
 # Here you are, all installed ;)
 ---
 
-# If your have a noticed that Spectrum and Audio are not synchron:
-## You need to adjust the Buffer_Time of MPD.
-### The Way for Audiostream is faster than the way to the screen, therfore you may need to buffer it.
-### Just edit the mpd.conf (restart afterwards...):
+## If you have noticed that Spectrum and Audio are not synchron:
+### You need to adjust the Buffer_Time of MPD.
+#### The Way for Audiostream is faster than the way to the screen, therfore you may need to buffer it.
+#### Just edit the mpd.conf (restart afterwards...):
 ```
 sudo nano /etc/mpd.conf
 ```
