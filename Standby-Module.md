@@ -18,3 +18,10 @@ If you wan't to solder the circuit by yourself, you can use this [schematic](htt
 My Code expects a "HIGH" signal at GPIO 26 (physical pin 37) -> If input @ this pin is not "HIGH", the Pi will shutdown.
 Workaround: Put +3.3V on that pin.
 Instructions how to change it in the code will follow.
+
+
+
+## Alternative Standby Module:
+[source from rudiratlos](https://github.com/rudiratlos/RPI_PowerMgmt)
+But remeber this:
+My Code expects a "HIGH" signal at GPIO 26 (physical pin 37)if "Standby-Circuit" is activated during Setup....
