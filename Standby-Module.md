@@ -25,3 +25,5 @@ Instructions how to change it in the code will follow.
 [source from rudiratlos](https://github.com/rudiratlos/RPI_PowerMgmt)
 But remeber this:
 My Code expects a "HIGH" signal at GPIO 26 (physical pin 37)if "Standby-Circuit" is activated during Setup....
+
+![Schematic](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/standby.jpg)
