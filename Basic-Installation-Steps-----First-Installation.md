@@ -22,29 +22,11 @@ https://sourceforge.net/projects/win32diskimager/
 ---
 ### Edit the config.txt
 * Open your File-Explorer/File-Browser and open the SD-Card Folder, which is labled as "boot"
-* There is a .txt file called "config.txt" -> open it with an texteditor.
-* replace the content of the textfile with the code below:
-```
-initramfs volumio.initrd
-gpu_mem=32
-max_usb_current=1
-dtparam=audio=on
-audio_pwm_mode=2
-disable_splash=1
-hdmi_force_hotplug=1
-hdmi_group=2
-hdmi_mode=87
-hdmi_cvt 1024 600 60 6 0 0 0
-hdmi_drive=1
-dtparam=spi=on
-dtparam=i2c1=on
-dtparam=i2c_arm=on
+* Check if there is a .txt file called "userconfig.txt" -> if not, make one (empty)
 
-include userconfig.txt
-``` 
-* save the file (with same name and folder!)
 * In the SD-Card Folder "boot", create a new textfile without any letters in it.
 * rename the textfile to "ssh" ("newtextfile.txt -> rename -> ssh)
+
 
 ## 3rd step:
 ---
