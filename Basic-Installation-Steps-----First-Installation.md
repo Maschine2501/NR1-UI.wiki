@@ -20,10 +20,13 @@ https://sourceforge.net/projects/win32diskimager/
 
 ## 2nd step:
 ---
-### Edit the config.txt
+### Prepare the /boot partition:
+
+### 2 a)
 * Open your File-Explorer/File-Browser and open the SD-Card Folder, which is labled as "boot"
 * Check if there is a .txt file called "userconfig.txt" -> if not, make one (empty)
 
+### 2 b) ssh File:
 * In the SD-Card Folder "boot", create a new textfile without any letters in it.
 * rename the textfile to "ssh" ("newtextfile.txt -> rename -> ssh)
 
