@@ -21,5 +21,5 @@
 [https://github.com/danielbruce/entypo](https://github.com/danielbruce/entypo)
 
 #### NotoSans:
-[](https://www.google.com/get/noto/help/cjk/)
-[](https://fonts.google.com/specimen/Noto+Sans+TC?preview.text_type=custom#about)
+[Noto](https://www.google.com/get/noto/help/cjk/)
+[Notosans](https://fonts.google.com/specimen/Noto+Sans+TC?preview.text_type=custom#about)
