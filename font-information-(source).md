@@ -19,3 +19,7 @@
 ![Entypo](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/entypo.jpg)
 
 [https://github.com/danielbruce/entypo](https://github.com/danielbruce/entypo)
+
+#### NotoSans:
+[](https://www.google.com/get/noto/help/cjk/)
+[](https://fonts.google.com/specimen/Noto+Sans+TC?preview.text_type=custom#about)
