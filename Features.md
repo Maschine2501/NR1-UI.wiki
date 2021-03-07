@@ -25,6 +25,17 @@
 * moved all Layout related stuff to a config file, for more easy handling [(./config/ScreenConfig.py)](https://github.com/Maschine2501/NR1-UI/blob/master/config/ScreenConfig.py)
 * Screen-Layouts are aviable
 * Screen-Layouts are conviniently selectable in a dedicated Menu
+* ssd1351 support
+* st7735 support
+* scrolling text in most screens
+* Prevented code from error by checking mpd.conf for Cava output -> If not present rebuild mpd.conf -> restart
+* improved stability of the code
+* improved stability with plugin playback
+
+
+
+
+
 * maybe more features will come... ^^
 
 * Some bugs will (not often) happen. Will debug it soon.
