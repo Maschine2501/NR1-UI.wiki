@@ -31,7 +31,7 @@
 * Prevented code from error by checking mpd.conf for Cava output -> If not present rebuild mpd.conf -> restart
 * improved stability of the code
 * improved stability with plugin playback
-
+* Albumart on Color Displays
 
 
 
