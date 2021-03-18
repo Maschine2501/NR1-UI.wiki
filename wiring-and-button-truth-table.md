@@ -14,6 +14,9 @@
 
 ![Wiring7735](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/wiring7735.png)
 
+* My display had a RS and a RES port. RES = RESET / RS = Register Select (DC)
+* The TFT/LCD Displays have a dedicated Power-In for Backlight (+3.3V)
+
 ## Shematic for Buttons (pull-up):
 
 ![Pull-Up-Resistor](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/Screenshot%20-%2001.03.2020%20%2C%2015_54_59.png)
