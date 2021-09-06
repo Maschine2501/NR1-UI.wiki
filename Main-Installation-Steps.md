@@ -2,7 +2,7 @@
 ```
 git clone https://github.com/Maschine2501/NR1-UI.git
 
-bash NR1-UI/install.sh
+bash NR1-UI/install-buildfix.sh
 ```
 ### Please be patient! The installation takes some time!
 #### (on a raspberry pi 4 4GB around 30 minutes)
