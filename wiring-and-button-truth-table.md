@@ -4,7 +4,7 @@
 
 ## The GPIO connections for SSD1322 and SSD1351
 
-![Wiring1322_1351](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/Wiring.jpg)
+![Wiring1322_1351](https://github.com/Maschine2501/NR1-UI/blob/master/wiki/wiring/wiring.jpg)
 
 ## The GPIO connections for SSD1306
 
