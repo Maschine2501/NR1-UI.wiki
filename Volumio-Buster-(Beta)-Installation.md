@@ -44,7 +44,7 @@ https://sourceforge.net/projects/win32diskimager/
 ### log in to the Web-UI and finish the "first start setup"
 
 ```
-git clone https://github.com/Maschine2501/NR1-UI.git
+git clone http://github.com/Maschine2501/NR1-UI.git
 
 bash NR1-UI/installbuster.sh
 ```
