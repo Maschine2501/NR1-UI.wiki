@@ -4,7 +4,7 @@
 
 * download Volumio Image:
 ```
-https://community.volumio.org/t/volumio-3-buster-beta-for-rpi/45263
+https://volumio.com/en/get-started/
 ```
 *download "Win32Diskimager":
 ```
