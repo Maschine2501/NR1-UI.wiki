@@ -42,6 +42,7 @@ https://sourceforge.net/projects/win32diskimager/
 ## 4th step:
 ---
 ### log in to the Web-UI and finish the "first start setup"
+#### if you want to use a HDMI (Touch-) Display, please install The Touch-Display Plugin, in Volumio-Plugin-Menu, first, then:
 
 ```
 git clone http://github.com/Maschine2501/NR1-UI.git
